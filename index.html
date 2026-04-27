@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de ia</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>CSS Gerador <span>com IA</span></h1>
+        <p>Descreva o que você imagina e veja a mágica acontecer</p>
+    </header>
+    
+    <main>
+        <textarea rows="3" placeholder="Ex: Fala cachorro" id="texta"></textarea>
+
+        <button id="botao-gerar">Gerar código</button>
+        
+        <div class="resultado">
+            <div>
+                <h2>codigo</h2>
+                <p id="bloco-codigo" class="bloco-codigo"></p>
+            </div>
+
+            <div>
+                <h2>preview</h2>
+                <iframe id="resultado-codigo" class="resultado-codigo"></iframe>
+            </div>
+        </div>
+    </main>
+
+</body>
+
+    <script src="scripts.js">
+
+    </script>
+</html>
